@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "MetalPricesApp",
-    "slug": "MetalPricesApp",
+    "name": "Metal Prices App",
+    "slug": "metal-prices-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",

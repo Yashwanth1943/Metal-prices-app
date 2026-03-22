@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
 import MetalCard from '../components/MetalCard';
 import { fetchMetalPrice } from '../services/api';
@@ -34,7 +34,6 @@ export default function HomeScreen() {
 
   return (
     <View style={{ flex: 1, padding: 20, backgroundColor: '#0f172a' }}>
-      <Text style={{ fontSize: 24, color: '#fff', marginBottom: 20 }}>Live Metal Prices</Text>
       {METALS.map((metal) => (
         <MetalCard
           key={metal}
